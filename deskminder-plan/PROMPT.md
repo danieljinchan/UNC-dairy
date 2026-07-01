@@ -13,9 +13,26 @@ no network. Everything stays on my Mac.
 - **Tauri v2** with a **React + TypeScript** frontend, styled with **Tailwind CSS**.
 - **SQLite** for local storage (via the Tauri SQL plugin), stored in the app's
   application-support directory.
-- Ship a proper macOS `.app` / `.dmg`. Support Light and Dark mode. Use the system
-  font (SF) and a clean, minimal, calm aesthetic — rounded cards, generous spacing,
-  one accent color, no clutter.
+- Ship a proper macOS `.app` / `.dmg`. Support Light and Dark mode.
+
+## Visual design — "Warm Paper & Clay"
+Match the accompanying `ui-mockup.html` design board exactly — it renders every screen.
+Do NOT make this look like a generic AI-generated app. The aesthetic is anchored in a
+real-world object: a potter's studio / a worn leather journal on a wooden desk. Warm,
+tactile, human, calm.
+
+- **Palette (use as design tokens):** Paper cream `#F4EDE1` (backgrounds), Card `#FBF7EF`
+  (raised surfaces), Sand `#E7D9C4` (borders/dividers/chips), **Clay `#C56B4A`** (the one
+  primary accent — used sparingly), Ink `#2B2B33` (text), Sage `#8A9A7B` (calm secondary
+  accent), Ochre `#C08A3E` (a tag color). Clay-deep `#A9542F` for pressed states.
+- **Type:** a serif for headings and the timer numerals (Iowan Old Style / Palatino /
+  Georgia stack); the system sans (SF Pro) for all body and UI text.
+- **Feel:** rounded cards (12–16px radius), generous spacing, a very subtle paper grain on
+  surfaces, soft shadows, a single clay accent. The countdown is a circular ring (clay arc
+  on a sand track). The check-in modal has a thin clay→sage gradient strip at the top and
+  reads as a calm prompt, never an error/alarm.
+- Provide the palette as CSS variables / a theme file so the other three worlds in the
+  design notes (Nightshift Brass dark, Herbarium, Coastal Morning) can be swapped in later.
 
 ## What the app does (core loop)
 1. **Start a work session.** From the menu-bar dropdown I hit "Start Working." A small
